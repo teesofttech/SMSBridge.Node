@@ -69,10 +69,16 @@ npm run example:twilio -- --send
 
 ## Use the SDK
 
-Build from source with `npm run build`, then import the client and adapter in your Node.js app.
+In a Node.js 22 or later app, install the SDK from npm.
+
+```sh
+npm install @teesofttech/smsbridge
+```
+
+Import the client and adapter from an ECMAScript module.
 
 ```js
-import { createEsmsAfricaProvider, createSmsClient } from './dist/index.js';
+import { createEsmsAfricaProvider, createSmsClient } from '@teesofttech/smsbridge';
 
 const sms = createSmsClient({
   defaultProvider: 'esms-africa',
