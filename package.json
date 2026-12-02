@@ -4,7 +4,6 @@
   "description": "Send SMS from a Node.js backend through a provider-agnostic client.",
   "license": "MIT",
   "type": "module",
-  "private": true,
   "engines": {
     "node": ">=22"
   },
@@ -33,5 +32,9 @@
   "devDependencies": {
     "@types/node": "22.20.7",
     "typescript": "5.9.3"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
   }
 }
