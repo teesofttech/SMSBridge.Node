@@ -2,6 +2,11 @@ import type { SmsMessage, SmsProvider, SmsSendOptions, SmsSendResult } from './t
 
 export { createEsmsAfricaProvider } from './providers/esms-africa.js';
 export type { EsmsAfricaOptions } from './providers/esms-africa.js';
+export { createTwilioProvider } from './providers/twilio.js';
+export type { TwilioOptions } from './providers/twilio.js';
+export { createVoicebipProvider } from './providers/voicebip.js';
+export type { VoicebipOptions } from './providers/voicebip.js';
+
 export type { SmsDeliveryStatus, SmsMessage, SmsProvider, SmsProviderResult, SmsSendOptions, SmsSendResult } from './types.js';
 
 export interface SmsClientOptions {

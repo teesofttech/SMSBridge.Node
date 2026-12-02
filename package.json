@@ -5,22 +5,31 @@
   "license": "MIT",
   "type": "module",
   "private": true,
-  "engines": { "node": ">=22" },
+  "engines": {
+    "node": ">=22"
+  },
   "exports": {
     ".": {
       "types": "./dist/index.d.ts",
       "import": "./dist/index.js"
     }
   },
-  "files": ["dist"],
+  "files": [
+    "dist"
+  ],
   "scripts": {
     "build": "tsc -p tsconfig.json",
     "test": "npm run build && node --test",
     "example:mock": "npm run build && node examples/esms-africa.mjs --mock",
     "example:sandbox": "npm run build && node examples/esms-africa.mjs",
-    "prepack": "npm run build"
+    "prepack": "npm run build",
+    "example:twilio": "npm run build && node examples/twilio-voicebip.mjs twilio",
+    "example:voicebip": "npm run build && node examples/twilio-voicebip.mjs voicebip"
   },
-  "repository": { "type": "git", "url": "https://github.com/teesofttech/SMSBridge.Node.git" },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/teesofttech/SMSBridge.Node.git"
+  },
   "devDependencies": {
     "@types/node": "22.20.7",
     "typescript": "5.9.3"

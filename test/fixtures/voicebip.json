@@ -1,0 +1,40 @@
+{
+  "accepted": {
+    "httpStatus": 201,
+    "response": {
+      "message_id": "voicebip-sim-001",
+      "status": "queued"
+    },
+    "result": {
+      "success": true,
+      "status": "Queued",
+      "providerMessageId": "voicebip-sim-001",
+      "errorCode": null,
+      "mayHaveBeenAccepted": false
+    }
+  },
+  "rejected": {
+    "httpStatus": 403,
+    "response": {
+      "error_code": "OPT_OUT_ENFORCED"
+    },
+    "result": {
+      "success": false,
+      "status": "Failed",
+      "providerMessageId": null,
+      "errorCode": "OPT_OUT_ENFORCED",
+      "mayHaveBeenAccepted": false
+    }
+  },
+  "ambiguous": {
+    "httpStatus": 503,
+    "response": {},
+    "result": {
+      "success": false,
+      "status": "Failed",
+      "providerMessageId": null,
+      "errorCode": "503",
+      "mayHaveBeenAccepted": true
+    }
+  }
+}
